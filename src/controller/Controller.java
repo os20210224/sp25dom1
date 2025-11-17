@@ -18,10 +18,10 @@ public class Controller {
     }
     
     public static Controller getInstance() {
-        if (instance != null) {
-            return instance;
+        if (instance == null) {
+            instance = new Controller();
         }
-        return new Controller();
+        return instance;
     }
 
     public static void main(String[] args) {
